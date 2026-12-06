@@ -1,0 +1,8 @@
+[package]
+name = "zonex-populate"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+zonex = { path = "../../../zonex" }
+walkdir = "2"

@@ -1,0 +1,5 @@
+/dist/
+/tools/zonex-populate/target/
+**/target/
+*.swp
+.DS_Store
